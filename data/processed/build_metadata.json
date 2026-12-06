@@ -1,14 +1,14 @@
 {
   "dataset": "Disaster Mortgage Impact Monitor - open county dataset",
-  "version": "0.1.0",
-  "built_utc": "2026-12-06T18:33:25Z",
+  "version": "0.2.0",
+  "built_utc": "2026-12-06T20:19:05Z",
   "inputs": {
     "declarations": {
       "title": "OpenFEMA Disaster Declarations Summaries v2",
       "url": "https://www.fema.gov/api/open/v2/DisasterDeclarationsSummaries.parquet",
       "landing": "https://www.fema.gov/openfema-data-page/disaster-declarations-summaries-v2",
       "file": "DisasterDeclarationsSummaries_v2.parquet",
-      "retrieved_utc": "2026-12-06T18:33:18Z",
+      "retrieved_utc": "2026-12-06T20:18:41Z",
       "bytes": 7406607,
       "sha256": "783c2953c8bdff18bfc507bd30ce08bd66540e5044fe274fb1ce1e67085d953a"
     },
@@ -17,7 +17,7 @@
       "url": "https://www.fema.gov/about/reports-and-data/openfema/v3/NfipClaimsV3.parquet",
       "landing": "https://www.fema.gov/openfema-data-page/fima-nfip-redacted-claims-v3",
       "file": "NfipClaimsV3.parquet",
-      "retrieved_utc": "2026-12-06T18:25:17Z",
+      "retrieved_utc": "2026-12-06T20:18:43Z",
       "bytes": 107977813,
       "sha256": "96a3e607e9d649811c7a863715af76a72bdb456c0372a9fa138be0d6cba6f43e"
     },
@@ -26,7 +26,7 @@
       "url": "https://www.fema.gov/api/open/v1/NfipResidentialPenetrationRates.csv",
       "landing": "https://www.fema.gov/openfema-data-page/nfip-residential-penetration-rates-v1",
       "file": "NfipResidentialPenetrationRates_v1.csv",
-      "retrieved_utc": "2026-12-06T18:25:18Z",
+      "retrieved_utc": "2026-12-06T20:18:44Z",
       "bytes": 355304,
       "sha256": "3a73bc2715f9bafa14aa28cb6424f364394d15770aada082c479d81ceebe5cf7"
     },
@@ -35,7 +35,7 @@
       "url": "https://www.fema.gov/about/reports-and-data/openfema/nri/v120/NRI_Table_Counties.zip",
       "landing": "https://www.fema.gov/flood-maps/products-tools/national-risk-index",
       "file": "NRI_Table_Counties_v120.zip",
-      "retrieved_utc": "2026-12-06T18:25:24Z",
+      "retrieved_utc": "2026-12-06T20:18:45Z",
       "bytes": 24966535,
       "sha256": "b99dae90a317b16630d7f9b1faa4a2784d5ca458761c1d3ab9646f046df9d072"
     },
@@ -44,7 +44,7 @@
       "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/5YRData/acsdt5y2024-b25081.dat",
       "landing": "https://www.census.gov/programs-surveys/acs/data/summary-file.html",
       "file": "acsdt5y2024-b25081.dat",
-      "retrieved_utc": "2026-12-06T18:25:33Z",
+      "retrieved_utc": "2026-12-06T20:18:45Z",
       "bytes": 42138836,
       "sha256": "2ebf00942968e2dc0707c9135a4ae14e5e683851829ed2ba411b427747a2dc9c"
     },
@@ -53,7 +53,7 @@
       "url": "https://zenodo.org/api/records/14829684/files/data_with_states.csv/content",
       "landing": "https://zenodo.org/records/14829684",
       "file": "senate_nonrenewals_2018_2023_with_states.csv",
-      "retrieved_utc": "2026-12-06T18:25:34Z",
+      "retrieved_utc": "2026-12-06T20:18:46Z",
       "bytes": 671955,
       "sha256": "2f930fdafad59e574c6a2bf9c86ae3e2994b724a624a09859fde7fac4a4d3683"
     },
@@ -62,7 +62,7 @@
       "url": "https://www2.census.gov/geo/docs/reference/ct_change/ct_cou_to_cousub_crosswalk.xlsx",
       "landing": "https://www2.census.gov/geo/docs/reference/ct_change/",
       "file": "ct_cou_to_cousub_crosswalk.xlsx",
-      "retrieved_utc": "2026-12-06T18:26:34Z",
+      "retrieved_utc": "2026-12-06T20:18:46Z",
       "bytes": 29159,
       "sha256": "f70c3ce6bac6e1e667ee29c150735224a9fb19d66edbdef17822ddc8006c238a"
     },
@@ -71,7 +71,7 @@
       "url": "https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_us_county_20m.zip",
       "landing": "https://www.census.gov/geographies/mapping-files/time-series/geo/cartographic-boundary.html",
       "file": "cb_2024_us_county_20m.zip",
-      "retrieved_utc": "2026-12-06T18:29:33Z",
+      "retrieved_utc": "2026-12-06T20:18:46Z",
       "bytes": 900230,
       "sha256": "c9a54fd95422436b8822e0b070a45a9bc3de08eb13f943cdba66e7a9c2a135ff"
     }
