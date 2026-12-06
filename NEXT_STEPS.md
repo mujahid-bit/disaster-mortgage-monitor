@@ -12,6 +12,7 @@ Updated 2026-12-06. Items marked **YOU** need your accounts or your judgment.
 - [x] Licenses (MIT code, CC BY 4.0 data), CITATION.cff, .zenodo.json
 - [x] GitHub workflows: tests pass on every push; daily update not yet confirmed
 - [x] ICE delinquency benchmarks confirmed at the source and cited
+- [x] SSRN working paper submitted 2026-12-06 (abstract ID 7793781, CC BY), under SSRN review
 - [x] Public GitHub repository: github.com/mujahid-bit/disaster-mortgage-monitor
 - [x] ORCID iD linked; Zenodo release v0.2.0 published: DOI 10.5281/zenodo.24905308 (all versions: 10.5281/zenodo.24905307)
 - [x] Drafts: SSRN working paper (papers/ssrn), JOSS paper (papers/joss)

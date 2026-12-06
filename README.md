@@ -28,6 +28,10 @@ agencies, journalists and researchers.
 
 **Example:** [Hurricane Isaias (2026) brief](briefs/hurricane-isaias-2026/brief.pdf)
 
+**Paper:** Merchant, M. (2026). *Stranded Homeowners: Measuring Uninsured, Unrepaired Disaster
+Damage and Mortgage Risk from FEMA Registrations in Near Real Time.* SSRN working paper 7793781.
+https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7793781
+
 ## Quick start
 
 Requires Python 3.9+.
