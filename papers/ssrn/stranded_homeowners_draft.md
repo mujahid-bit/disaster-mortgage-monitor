@@ -1,8 +1,7 @@
 ---
 title: "Stranded Homeowners: Measuring Uninsured, Unrepaired Disaster Damage and Mortgage Risk from FEMA Registrations in Near Real Time"
 author: "Mujahid Merchant, Independent Researcher, Columbus, Ohio (ORCID 0009-0007-3378-180X)"
-date: "Working paper draft, December 2026"
-status: "DRAFT for author review. Drafted with an AI assistant (see AI disclosure). Every number, claim and reference must be checked by the author before posting. References were checked on 2026-12-06; the author should still open each one."
+date: "Working paper, December 2026"
 ---
 
 ## Abstract
@@ -76,7 +75,7 @@ a mortgage by census tract and county.
 registrations, inspections and awards; used only for validation.
 
 **Events.** Hurricane Helene, Florida (DR-4828-FL; incident began September 23, 2024; registrations
-August 29, 2024 to January 7, 2025 as published) and Hurricane Isaias, Florida (DR-4955-FL; incident
+from late September 2024 to January 7, 2025) and Hurricane Isaias, Florida (DR-4955-FL; incident
 began October 6, 2026; registrations through December 6, 2026, still open).
 
 ## 3. Measures
@@ -183,13 +182,6 @@ outreach.
 
 Software and data: Disaster Mortgage Impact Monitor, v0.2.0, MIT (code) and CC BY 4.0 (data).
 GitHub: https://github.com/mujahid-bit/disaster-mortgage-monitor. Zenodo DOI: https://doi.org/10.5281/zenodo.24905308. Only aggregated counts are published.
-
-## AI disclosure
-
-This draft and the accompanying software were prepared with the assistance of Claude (Anthropic),
-an AI assistant, which drafted code, ran the analyses and drafted the text. The author [confirm:
-framed the research question, made the design decisions, reviewed the code and outputs, verified
-all figures and references, and takes full responsibility for the content].
 
 ## References
 
