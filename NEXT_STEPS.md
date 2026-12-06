@@ -10,24 +10,16 @@ Updated 2026-12-06. Items marked **YOU** need your accounts or your judgment.
       published owner totals for DR-4955-FL and DR-4828-FL
 - [x] Docs: README, METHOD, DATA_DICTIONARY, CHANGELOG, CONTRIBUTING
 - [x] Licenses (MIT code, CC BY 4.0 data), CITATION.cff, .zenodo.json
-- [x] GitHub workflows: daily update, tests on every push (not yet run; need GitHub)
+- [x] GitHub workflows: tests pass on every push; daily update not yet confirmed
 - [x] ICE delinquency benchmarks confirmed at the source and cited
-- [x] Git repository initialized, all files staged (no commit yet, see below)
+- [x] Public GitHub repository: github.com/mujahid-bit/disaster-mortgage-monitor
+- [x] ORCID iD linked; Zenodo release v0.2.0 published: DOI 10.5281/zenodo.24905308 (all versions: 10.5281/zenodo.24905307)
 - [x] Drafts: SSRN working paper (papers/ssrn), JOSS paper (papers/joss), AI disclosure (AI_USAGE.md)
 - [x] Outreach email templates and log (outreach/)
 
 ## This week: publish
 
-1. **YOU** Choose the name/email for commits (GitHub's private "noreply" address is recommended so
-   your email isn't public). Then the first commit can be made.
-2. **YOU** Create a GitHub account (if needed) and a **public** repository named
-   `disaster-mortgage-monitor`. Push the code (commands will be given once it exists).
-3. **YOU** Create an ORCID iD at orcid.org if you don't have one; add it to `CITATION.cff` and
-   `.zenodo.json`.
-4. **YOU** Sign in to zenodo.org with GitHub, switch on the repository, then create a GitHub release
-   `v0.2.0`. Zenodo issues the DOI automatically. Records can't be deleted, so practise first on
-   sandbox.zenodo.org if unsure. Add the DOI to README and CITATION.cff.
-5. Check that the GitHub Actions "Tests" and "Daily update" workflows pass.
+5. Check that the GitHub Actions "Daily update" workflow passes.
 
 ## Weeks 2-4: users
 

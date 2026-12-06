@@ -26,7 +26,7 @@ declaration that shows, by county and census tract:
 The brief for [disaster] is attached. Members with loans in these areas may find it useful for
 forbearance outreach and portfolio review. It's free to share in your newsletter.
 
-The data and method are public: [GitHub URL], DOI [DOI].
+The data and method are public: https://github.com/mujahid-bit/disaster-mortgage-monitor, DOI https://doi.org/10.5281/zenodo.24905307.
 
 Best regards,
 [Your name], [title/affiliation]
@@ -47,7 +47,7 @@ I publish these counts by census tract, free, updated daily: attached is the bri
 list ([top tracts/areas]). It may help your network decide where to send counselors and repair
 resources first.
 
-Data and method: [GitHub URL]. I'd welcome any feedback on what would make it more useful for
+Data and method: https://github.com/mujahid-bit/disaster-mortgage-monitor. I'd welcome any feedback on what would make it more useful for
 counselors.
 
 [Your name]
@@ -64,7 +64,7 @@ Attached is a one-page brief on [declaration id]: mortgaged homes in the declare
 flood-insurance gap, insurance non-renewal trends, and homeowners left without repair funding
 according to FEMA registrations as of [date]. Tract-level counts are in the linked CSV.
 
-It is free and open (CC BY 4.0) and updates daily while registration is open: [GitHub URL].
+It is free and open (CC BY 4.0) and updates daily while registration is open: https://github.com/mujahid-bit/disaster-mortgage-monitor.
 
 [Your name]
 
@@ -81,7 +81,7 @@ insurance covering the damage, need repairs to be livable, and have received no 
 [Top county] has the most ([n]). Half report household income of $30,000 or less.
 
 I built an open tool that computes this from public FEMA and Census data; the totals match FEMA's
-published figures. Brief attached; tract-level data at [GitHub URL]. Happy to explain the method
+published figures. Brief attached; tract-level data at https://github.com/mujahid-bit/disaster-mortgage-monitor. Happy to explain the method
 or run numbers for your coverage area.
 
 [Your name], [title/affiliation], [phone]

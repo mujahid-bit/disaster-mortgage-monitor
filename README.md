@@ -1,5 +1,7 @@
 # Disaster Mortgage Impact Monitor
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24905307.svg)](https://doi.org/10.5281/zenodo.24905307)
+
 A free, open tool that estimates how a US federal disaster declaration affects homeowners with
 mortgages, county by county, within days of the declaration.
 
@@ -65,7 +67,13 @@ No proprietary or loan-level data are redistributed.
 
 ## Citation
 
-If you use the dataset or briefs, please cite the Zenodo DOI (see [CITATION.cff](CITATION.cff)).
+If you use the dataset, briefs or software, please cite:
+
+> Merchant, M. (2026). *Disaster Mortgage Impact Monitor: open county dataset and rapid disaster
+> briefs* (Version 0.2.0) [Data set and software]. Zenodo. https://doi.org/10.5281/zenodo.24905308
+
+To cite all versions (always resolves to the latest), use https://doi.org/10.5281/zenodo.24905307.
+Machine-readable metadata: [CITATION.cff](CITATION.cff).
 
 ## License
 

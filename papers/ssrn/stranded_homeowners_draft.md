@@ -182,7 +182,7 @@ outreach.
 ## Data and code availability
 
 Software and data: Disaster Mortgage Impact Monitor, v0.2.0, MIT (code) and CC BY 4.0 (data).
-GitHub: [add URL]. Zenodo DOI: [add DOI after release]. Only aggregated counts are published.
+GitHub: https://github.com/mujahid-bit/disaster-mortgage-monitor. Zenodo DOI: https://doi.org/10.5281/zenodo.24905308. Only aggregated counts are published.
 
 ## AI disclosure
 
@@ -202,5 +202,6 @@ all figures and references, and takes full responsibility for the content].
 - University of Maryland Smith School (2025). Mortgage Natural Hazard Analyzer. [verify]
 - North Carolina flood damage and mortgage study, Natural Hazards and Earth System Sciences 26, 675 (2026). [verify authors and title]
 - Fannie Mae / Wharton. Flood damage and mortgage credit risk: Hurricane Harvey. [verify authors, year]
+- Merchant, M. (2026). Disaster Mortgage Impact Monitor, v0.2.0 [data set and software]. Zenodo. https://doi.org/10.5281/zenodo.24905308
 - US Census Bureau. American Community Survey 2020-2024 5-year estimates, table B25081.
 - USAFacts. How many disasters are declared in the US? [verify]

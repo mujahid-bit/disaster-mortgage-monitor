@@ -9,5 +9,14 @@ authors:
   - family-names: Merchant
     given-names: Mujahid
     orcid: "https://orcid.org/0009-0007-3378-180X"
-# doi: 10.5281/zenodo.XXXXXXX  # add after the first Zenodo release
+doi: 10.5281/zenodo.24905307
+url: "https://doi.org/10.5281/zenodo.24905307"
+repository-code: "https://github.com/mujahid-bit/disaster-mortgage-monitor"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24905307
+    description: "All versions (always resolves to the latest)"
+  - type: doi
+    value: 10.5281/zenodo.24905308
+    description: "Version 0.2.0"
 keywords: [disaster, mortgage, flood insurance, FEMA, NFIP, climate risk, housing]
