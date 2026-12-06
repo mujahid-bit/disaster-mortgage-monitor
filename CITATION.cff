@@ -8,6 +8,6 @@ type: dataset
 authors:
   - family-names: Merchant
     given-names: Mujahid
-    # orcid: "https://orcid.org/0000-0000-0000-0000"  # add your ORCID
+    orcid: "https://orcid.org/0009-0007-3378-180X"
 # doi: 10.5281/zenodo.XXXXXXX  # add after the first Zenodo release
 keywords: [disaster, mortgage, flood insurance, FEMA, NFIP, climate risk, housing]

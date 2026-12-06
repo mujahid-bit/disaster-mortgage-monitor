@@ -9,7 +9,7 @@ tags:
   - housing finance
 authors:
   - name: Mujahid Merchant
-    orcid: 0000-0000-0000-0000  # TODO add ORCID
+    orcid: 0009-0007-3378-180X
     affiliation: 1
 affiliations:
   - name: TODO add affiliation
