@@ -9,3 +9,6 @@ data/raw/*
 # Internal build artefacts
 data/processed/_*
 *.part
+
+# private outreach log (contains contacts' emails); kept on this Mac only
+outreach/log.csv
