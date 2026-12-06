@@ -91,7 +91,7 @@ users, citations of the Zenodo DOI, press use, users' letters). Do not include a
 TODO (required by JOSS): tools and versions (Claude, Anthropic, via Claude Code, December 2026),
 where used (code, tests, documentation, paper drafting), nature and scope of assistance, and the
 author's confirmation that they reviewed, edited and validated all AI-assisted outputs and made the
-core design decisions. See AI_USAGE.md.
+core design decisions.
 
 # Acknowledgements
 

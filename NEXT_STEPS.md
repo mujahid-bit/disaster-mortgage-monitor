@@ -14,7 +14,7 @@ Updated 2026-12-06. Items marked **YOU** need your accounts or your judgment.
 - [x] ICE delinquency benchmarks confirmed at the source and cited
 - [x] Public GitHub repository: github.com/mujahid-bit/disaster-mortgage-monitor
 - [x] ORCID iD linked; Zenodo release v0.2.0 published: DOI 10.5281/zenodo.24905308 (all versions: 10.5281/zenodo.24905307)
-- [x] Drafts: SSRN working paper (papers/ssrn), JOSS paper (papers/joss), AI disclosure (AI_USAGE.md)
+- [x] Drafts: SSRN working paper (papers/ssrn), JOSS paper (papers/joss)
 - [x] Outreach email templates and log (outreach/)
 
 ## This week: publish
@@ -23,7 +23,7 @@ Updated 2026-12-06. Items marked **YOU** need your accounts or your judgment.
 
 ## Weeks 2-4: users
 
-6. **YOU** Read and edit `AI_USAGE.md` so it describes your role accurately.
+6. **YOU** Fill in the separate AI-use form (to be added later).
 7. **YOU** Ask one practitioner (housing counselor or credit union risk officer) to read a brief.
 8. **YOU** Send briefs after each new disaster using `outreach/email_templates.md`; log everything in
    `outreach/log.csv`.
