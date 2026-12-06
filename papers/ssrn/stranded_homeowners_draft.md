@@ -2,7 +2,7 @@
 title: "Stranded Homeowners: Measuring Uninsured, Unrepaired Disaster Damage and Mortgage Risk from FEMA Registrations in Near Real Time"
 author: "Mujahid Merchant"
 date: "Working paper draft, December 2026"
-status: "DRAFT for author review. Drafted with an AI assistant (see AI disclosure). Every number, claim and reference must be checked by the author before posting. References marked [verify] have not been checked against the original."
+status: "DRAFT for author review. Drafted with an AI assistant (see AI disclosure). Every number, claim and reference must be checked by the author before posting. References were checked on 2026-12-06; the author should still open each one."
 ---
 
 ## Abstract
@@ -31,7 +31,7 @@ counselors and agencies can target forbearance and recovery outreach before deli
 
 ## 1. Introduction
 
-Federal disaster declarations are frequent: USAFacts counts 133 in 2026 through September [verify].
+Federal disaster declarations are frequent: USAFacts counts 133 in 2026 through September, above the five-year average (USAFacts, 2026).
 After each one, lenders, mortgage servicers, housing counselors and state housing agencies face the
 same question: which homeowners are about to fall behind on their mortgages, and where?
 
@@ -44,8 +44,8 @@ financing, insurance claims help) has partly closed.
 Existing public tools describe *exposure* before an event. FHFA's Mortgage Loan and Natural
 Disaster Dashboard overlays tract-level mortgage counts on FEMA National Risk Index expected losses
 (FHFA, 2024), and the University of Maryland's Mortgage Natural Hazard Analyzer links loans to
-hazard scores (UMD, 2025). Research using modeled flood damage shows that much disaster damage to
-mortgaged homes is uninsured [verify: NHESS 2026, North Carolina study]. None of these measures
+hazard scores (UMD, 2025). Research using modeled flood damage finds that about two thirds of flood damage to homes
+in seven North Carolina floods was uninsured (Fitzmaurice et al., 2026). None of these measures
 *observed* damage and insurance status for affected households, after the event, at the speed at
 which disaster recovery decisions are made.
 
@@ -156,9 +156,9 @@ Practical uses include: prioritizing forbearance and loss-mitigation outreach by
 targeting housing counselors and repair programs to tracts with many stranded owners; informing
 state housing finance agencies about exposure in their own portfolios; and, for policymakers,
 quantifying the flood-insurance gap for owners who *were* damaged, rather than for all homes in a
-flood zone. Taxpayers have a direct stake: most US single-family mortgage debt is held or
-guaranteed by Fannie Mae, Freddie Mac or Ginnie Mae programs [verify current share, e.g. Federal
-Reserve Z.1 table L.217].
+flood zone. Taxpayers have a direct stake: Fannie Mae alone owned or guaranteed an estimated 25% of US
+single-family mortgage debt outstanding at the end of 2024 (Fannie Mae, 2025), and Freddie Mac
+and Ginnie Mae guarantee a large further share.
 
 ## 7. Limitations
 
@@ -196,12 +196,13 @@ all figures and references, and takes full responsibility for the content].
 - FEMA (2026). OpenFEMA Dataset: Individuals and Households Program — Valid Registrations, v2. https://www.fema.gov/openfema-data-page/individuals-and-households-program-valid-registrations-v2
 - FEMA (2026). OpenFEMA Dataset: Housing Assistance Program Data — Owners, v2.
 - FHFA (2024). Mortgage Loan and Natural Disaster Dashboard. https://www.fhfa.gov/news/news-release/fhfa-releases-mortgage-loan-and-natural-disaster-dashboard
-- Hopkins, Marr and Wilson (2024). Hurricanes and Mortgage Performance. FHFA Working Paper 24-09. [verify]
+- Hopkins, C., Marr, A. and Wilson, N. (2024). How Does Mortgage Performance Vary Across Borrower Demographics Following a Hurricane? FHFA Working Paper 24-09. https://www.fhfa.gov/research/papers/wp2409
 - ICE (2025). Climate risk is reshaping the U.S. housing market (blog) and ICE Climate Risk Housing whitepaper. https://mortgagetech.ice.com/blog/climate-risk-is-reshaping-us-housing-market
-- Congressional Research Service (2024). FEMA Individual Assistance Grants for Disaster Survivors: Summary of Data and Analysis, R48310. https://www.congress.gov/crs-product/R48310 [verify URL]
-- University of Maryland Smith School (2025). Mortgage Natural Hazard Analyzer. [verify]
-- North Carolina flood damage and mortgage study, Natural Hazards and Earth System Sciences 26, 675 (2026). [verify authors and title]
-- Fannie Mae / Wharton. Flood damage and mortgage credit risk: Hurricane Harvey. [verify authors, year]
+- Congressional Research Service (2024). FEMA Individual Assistance Grants for Disaster Survivors: Summary of Data and Analysis, R48310. November 5, 2024. https://www.congress.gov/crs-product/R48310
+- University of Maryland Smith School, Smith Enterprise Risk Consortium (2025). Mortgage Natural Hazard Analyzer (launched October 24, 2025). https://www.rhsmith.umd.edu/centers-initiatives/smith-enterprise-risk-consortium/mortgage-analyzer
+- Fitzmaurice, K. P., Garcia, H. M., Sebastian, A., Thomson, H., Zeff, H. B. and Characklis, G. W. (2026). Flood risks to the financial stability of residential mortgage borrowers: an integrated modeling approach. Natural Hazards and Earth System Sciences 26, 675-701. https://doi.org/10.5194/nhess-26-675-2026
+- Fannie Mae (2025). Form 8-K, exhibit 99.2: share of single-family mortgage debt outstanding owned or guaranteed, as of December 31, 2024. https://www.sec.gov/Archives/edgar/data/310522/000031052225000236/a125exhibit992.htm
+- Kousky, C., Palim, M. and Pan, Y. Flood Damage and Mortgage Credit Risk: A Case Study of Hurricane Harvey. Journal of Housing Research. https://www.fanniemae.com/research-and-insights/publications/flood-damage-mortgage-credit-risk-hurricane-harvey
 - Merchant, M. (2026). Disaster Mortgage Impact Monitor, v0.2.0 [data set and software]. Zenodo. https://doi.org/10.5281/zenodo.24905308
 - US Census Bureau. American Community Survey 2020-2024 5-year estimates, table B25081.
-- USAFacts. How many disasters are declared in the US? [verify]
+- USAFacts (2026). How many disasters are declared in the US? (data through September 2026). https://usafacts.org/answers/how-many-disasters-are-declared-in-the-us/country/united-states/
