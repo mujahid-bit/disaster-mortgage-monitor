@@ -61,11 +61,6 @@ Second, I validate the measure against FEMA's independent aggregate publication.
 the measure's patterns for two hurricanes and release open software that computes it for any
 declaration with Individual Assistance, updated daily.
 
-The paper complements my earlier work estimating the causal effect of federally declared
-disasters on mortgage default with loan-level data and causal machine learning (Merchant, 2026).
-That work measures how much default risk rises after a disaster; the measure here identifies,
-within days, which homeowners and neighborhoods are most likely to carry that risk.
-
 ## 2. Data
 
 **FEMA IHP Valid Registrations v2.** One record per registered household (OpenFEMA, 2026). I use
@@ -208,7 +203,6 @@ all figures and references, and takes full responsibility for the content].
 - Fitzmaurice, K. P., Garcia, H. M., Sebastian, A., Thomson, H., Zeff, H. B. and Characklis, G. W. (2026). Flood risks to the financial stability of residential mortgage borrowers: an integrated modeling approach. Natural Hazards and Earth System Sciences 26, 675-701. https://doi.org/10.5194/nhess-26-675-2026
 - Fannie Mae (2025). Form 8-K, exhibit 99.2: share of single-family mortgage debt outstanding owned or guaranteed, as of December 31, 2024. https://www.sec.gov/Archives/edgar/data/310522/000031052225000236/a125exhibit992.htm
 - Kousky, C., Palim, M. and Pan, Y. Flood Damage and Mortgage Credit Risk: A Case Study of Hurricane Harvey. Journal of Housing Research. https://www.fanniemae.com/research-and-insights/publications/flood-damage-mortgage-credit-risk-hurricane-harvey
-- Merchant, M. (2026). Causal Machine Learning for Climate-Adjusted Mortgage Default Risk. SSRN Working Paper 6759885. https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6759885 [author: confirm year]
 - Merchant, M. (2026). Disaster Mortgage Impact Monitor, v0.2.0 [data set and software]. Zenodo. https://doi.org/10.5281/zenodo.24905308
 - US Census Bureau. American Community Survey 2020-2024 5-year estimates, table B25081.
 - USAFacts (2026). How many disasters are declared in the US? (data through September 2026). https://usafacts.org/answers/how-many-disasters-are-declared-in-the-us/country/united-states/
