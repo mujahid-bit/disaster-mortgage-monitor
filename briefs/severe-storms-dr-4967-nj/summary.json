@@ -1,0 +1,53 @@
+{
+  "name": "Severe Storms (DR-4967-NJ)",
+  "dataset_version": "0.1.0",
+  "generated_utc": "2026-12-06T18:33:28Z",
+  "declarations": [
+    {
+      "declaration_id": "DR-4967-NJ",
+      "title": "SEVERE STORMS",
+      "state": "NJ",
+      "incident_type": "Coastal Storm",
+      "category": "coastal_storm",
+      "begin": "2026-09-25T00:00:00.000",
+      "end": "2026-09-27T00:00:00.000",
+      "declared": "2026-12-02T00:00:00.000",
+      "ia": false,
+      "counties": 3
+    }
+  ],
+  "incident_category": "coastal_storm",
+  "totals": {
+    "counties": 3,
+    "states": [
+      "NJ"
+    ],
+    "owner_occupied": 301507.0,
+    "with_mortgage": 188195.0,
+    "with_mortgage_moe": 2592.612581933521,
+    "mortgage_share": 0.624181196456467,
+    "res_structures": 384467.0,
+    "nfip_policies": 52326.0,
+    "nfip_penetration": 0.13610010742144318,
+    "sfha_structures": 66653.0,
+    "sfha_uninsured": 21350.0,
+    "sfha_uninsured_share": 0.3203156647112658,
+    "nonrenewal_2018": 0.004280961967715509,
+    "nonrenewal_2023": 0.010295011724437564,
+    "eal_building": 431766534.1612191,
+    "high_risk_counties": 1,
+    "decl_last10y_median": 6.0,
+    "nfip_claims_last10y": 2572.0,
+    "nfip_paid_last10y": 42837366.0,
+    "event_claims": 550.0,
+    "event_paid": 4296403.21,
+    "event_window": [
+      "2026-09-25",
+      "2026-10-27"
+    ],
+    "claims_data_asof": "2026-12-06",
+    "partial_ct_regions": 0,
+    "outside_coverage": []
+  },
+  "delinquency_uplift": null
+}

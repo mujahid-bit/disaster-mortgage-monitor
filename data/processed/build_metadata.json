@@ -1,0 +1,96 @@
+{
+  "dataset": "Disaster Mortgage Impact Monitor - open county dataset",
+  "version": "0.1.0",
+  "built_utc": "2026-12-06T18:33:25Z",
+  "inputs": {
+    "declarations": {
+      "title": "OpenFEMA Disaster Declarations Summaries v2",
+      "url": "https://www.fema.gov/api/open/v2/DisasterDeclarationsSummaries.parquet",
+      "landing": "https://www.fema.gov/openfema-data-page/disaster-declarations-summaries-v2",
+      "file": "DisasterDeclarationsSummaries_v2.parquet",
+      "retrieved_utc": "2026-12-06T18:33:18Z",
+      "bytes": 7406607,
+      "sha256": "783c2953c8bdff18bfc507bd30ce08bd66540e5044fe274fb1ce1e67085d953a"
+    },
+    "nfip_claims": {
+      "title": "OpenFEMA FIMA NFIP Redacted Claims v3",
+      "url": "https://www.fema.gov/about/reports-and-data/openfema/v3/NfipClaimsV3.parquet",
+      "landing": "https://www.fema.gov/openfema-data-page/fima-nfip-redacted-claims-v3",
+      "file": "NfipClaimsV3.parquet",
+      "retrieved_utc": "2026-12-06T18:25:17Z",
+      "bytes": 107977813,
+      "sha256": "96a3e607e9d649811c7a863715af76a72bdb456c0372a9fa138be0d6cba6f43e"
+    },
+    "nfip_penetration": {
+      "title": "OpenFEMA NFIP Residential Penetration Rates v1",
+      "url": "https://www.fema.gov/api/open/v1/NfipResidentialPenetrationRates.csv",
+      "landing": "https://www.fema.gov/openfema-data-page/nfip-residential-penetration-rates-v1",
+      "file": "NfipResidentialPenetrationRates_v1.csv",
+      "retrieved_utc": "2026-12-06T18:25:18Z",
+      "bytes": 355304,
+      "sha256": "3a73bc2715f9bafa14aa28cb6424f364394d15770aada082c479d81ceebe5cf7"
+    },
+    "nri": {
+      "title": "FEMA National Risk Index v1.20 (December 2025), county table",
+      "url": "https://www.fema.gov/about/reports-and-data/openfema/nri/v120/NRI_Table_Counties.zip",
+      "landing": "https://www.fema.gov/flood-maps/products-tools/national-risk-index",
+      "file": "NRI_Table_Counties_v120.zip",
+      "retrieved_utc": "2026-12-06T18:25:24Z",
+      "bytes": 24966535,
+      "sha256": "b99dae90a317b16630d7f9b1faa4a2784d5ca458761c1d3ab9646f046df9d072"
+    },
+    "acs_mortgage": {
+      "title": "Census ACS 2020-2024 5-year, table B25081 (Mortgage Status)",
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/5YRData/acsdt5y2024-b25081.dat",
+      "landing": "https://www.census.gov/programs-surveys/acs/data/summary-file.html",
+      "file": "acsdt5y2024-b25081.dat",
+      "retrieved_utc": "2026-12-06T18:25:33Z",
+      "bytes": 42138836,
+      "sha256": "2ebf00942968e2dc0707c9135a4ae14e5e683851829ed2ba411b427747a2dc9c"
+    },
+    "nonrenewals": {
+      "title": "Senate Budget Committee homeowners insurance non-renewal data, 2018-2023 (Zenodo 14829684)",
+      "url": "https://zenodo.org/api/records/14829684/files/data_with_states.csv/content",
+      "landing": "https://zenodo.org/records/14829684",
+      "file": "senate_nonrenewals_2018_2023_with_states.csv",
+      "retrieved_utc": "2026-12-06T18:25:34Z",
+      "bytes": 671955,
+      "sha256": "2f930fdafad59e574c6a2bf9c86ae3e2994b724a624a09859fde7fac4a4d3683"
+    },
+    "ct_crosswalk": {
+      "title": "Census Bureau Connecticut county to planning region crosswalk (county subdivisions)",
+      "url": "https://www2.census.gov/geo/docs/reference/ct_change/ct_cou_to_cousub_crosswalk.xlsx",
+      "landing": "https://www2.census.gov/geo/docs/reference/ct_change/",
+      "file": "ct_cou_to_cousub_crosswalk.xlsx",
+      "retrieved_utc": "2026-12-06T18:26:34Z",
+      "bytes": 29159,
+      "sha256": "f70c3ce6bac6e1e667ee29c150735224a9fb19d66edbdef17822ddc8006c238a"
+    },
+    "county_shapes": {
+      "title": "Census Bureau cartographic boundary file, counties, 2024, 1:20m",
+      "url": "https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_us_county_20m.zip",
+      "landing": "https://www.census.gov/geographies/mapping-files/time-series/geo/cartographic-boundary.html",
+      "file": "cb_2024_us_county_20m.zip",
+      "retrieved_utc": "2026-12-06T18:29:33Z",
+      "bytes": 900230,
+      "sha256": "c9a54fd95422436b8822e0b070a45a9bc3de08eb13f943cdba66e7a9c2a135ff"
+    }
+  },
+  "rows": {
+    "county_profile": 3232,
+    "county_year": 151904,
+    "declaration_counties": 127717
+  },
+  "coverage": {
+    "counties": 3232,
+    "with_acs": 3222,
+    "with_nfip_penetration": 2940,
+    "with_nonrenewal_2023": 3135,
+    "declaration_rows_outside_spine": 123,
+    "nonrenewal_names_unmatched": 0
+  },
+  "license": {
+    "code": "MIT",
+    "data": "CC BY 4.0"
+  }
+}

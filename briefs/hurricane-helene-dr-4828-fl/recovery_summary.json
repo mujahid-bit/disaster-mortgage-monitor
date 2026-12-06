@@ -1,0 +1,33 @@
+{
+  "name": "Hurricane Helene (DR-4828-FL)",
+  "declarations": [
+    "DR-4828-FL"
+  ],
+  "totals": {
+    "owner_registrations": 165383.0,
+    "owners_damaged": 51644.0,
+    "owners_destroyed": 265.0,
+    "verified_loss_usd": 708384282.04,
+    "fema_repair_paid_usd": 301542313.46,
+    "owners_uninsured_damaged": 25378.0,
+    "owners_flood_damage_no_flood_ins": 18362.0,
+    "owners_uninsured_needing_repair": 25281.0,
+    "owners_stranded": 3098.0,
+    "owners_stranded_low_income": 1544.0,
+    "unfunded_gap_usd": 69148369.96,
+    "uninsured_share_of_damaged": 0.49140267988536906,
+    "est_mortgaged_stranded": 1258.696296460894,
+    "est_mortgaged_uninsured_damaged": 10839.455531603122,
+    "all_registrations": 320064,
+    "renter_registrations": 149564,
+    "owners_inspected": 72974,
+    "loss_values_standardized": false,
+    "latest_application": "2025-01-07",
+    "declarations_covered": [
+      "DR-4828-FL"
+    ],
+    "declarations_without_registrations": []
+  },
+  "generated_utc": "2026-12-06T19:06:07Z",
+  "source": "https://www.fema.gov/api/open/v2/IndividualsAndHouseholdsProgramValidRegistrations"
+}

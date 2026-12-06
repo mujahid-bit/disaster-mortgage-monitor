@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+# Raw downloads are large and reproducible; keep only the manifest.
+data/raw/*
+!data/raw/manifest.json
+# Internal build artefacts
+data/processed/_*
+*.part

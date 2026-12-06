@@ -1,0 +1,3 @@
+fips,county_name,state_abbr,declarations,area_weight,acs_owner_occupied,acs_with_mortgage,acs_with_mortgage_moe,nfip_res_structures,nfip_res_policies,nfip_penetration_rate,nfip_sfha_structures,nfip_sfha_policies,nfip_penetration_rate_sfha,sfha_uninsured,nonrenewal_rate_2018,nonrenewal_rate_2023,nri_risk_rating,nri_eal_building_usd,decl_last10y,nfip_claims_last10y,nfip_paid_last10y_usd,event_claims,event_paid
+08007,Archuleta,CO,DR-4966-CO,1.0,4741.0,2625.0,324.0,10247.0,76.0,0.0074,231.0,59.0,0.2554,172.0,0.0097,0.0144,Very Low,7652416.99331371,4,7,122589,32.0,125783.75
+08105,Rio Grande,CO,DR-4966-CO,1.0,3444.0,2095.0,284.0,7841.0,94.0,0.012,694.0,81.0,0.1167,613.0,0.0069,0.0074,Relatively Low,5226505.038270603,3,3,10287,24.0,147369.97

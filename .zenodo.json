@@ -1,0 +1,9 @@
+{
+  "title": "Disaster Mortgage Impact Monitor: open county dataset and rapid disaster briefs",
+  "upload_type": "dataset",
+  "description": "County-level open dataset combining FEMA disaster declarations, NFIP claims and flood insurance penetration, FEMA National Risk Index, Census ACS mortgage status and homeowners insurance non-renewal data, with code that produces a one-page mortgage impact brief for each FEMA major disaster declaration. See docs/METHOD.md.",
+  "creators": [{"name": "Merchant, Mujahid"}],
+  "license": "cc-by-4.0",
+  "keywords": ["disaster", "mortgage", "flood insurance", "FEMA", "NFIP", "climate risk", "housing finance"],
+  "version": "0.2.0"
+}

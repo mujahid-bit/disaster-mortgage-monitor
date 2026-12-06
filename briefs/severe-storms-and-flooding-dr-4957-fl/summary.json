@@ -1,0 +1,58 @@
+{
+  "name": "Severe Storms And Flooding (DR-4957-FL)",
+  "dataset_version": "0.1.0",
+  "generated_utc": "2026-12-06T18:33:26Z",
+  "declarations": [
+    {
+      "declaration_id": "DR-4957-FL",
+      "title": "SEVERE STORMS AND FLOODING",
+      "state": "FL",
+      "incident_type": "Flood",
+      "category": "flood",
+      "begin": "2026-11-16T00:00:00.000",
+      "end": null,
+      "declared": "2026-11-26T00:00:00.000",
+      "ia": false,
+      "counties": 8
+    }
+  ],
+  "incident_category": "flood",
+  "totals": {
+    "counties": 8,
+    "states": [
+      "FL"
+    ],
+    "owner_occupied": 1402957.0,
+    "with_mortgage": 836041.0,
+    "with_mortgage_moe": 6901.866993792331,
+    "mortgage_share": 0.5959134884390612,
+    "res_structures": 1668056.0,
+    "nfip_policies": 215703.0,
+    "nfip_penetration": 0.12931400384639363,
+    "sfha_structures": 204383.0,
+    "sfha_uninsured": 78772.0,
+    "sfha_uninsured_share": 0.38541365964879665,
+    "nonrenewal_2018": 0.012224275227252149,
+    "nonrenewal_2023": 0.030062930367787455,
+    "eal_building": 1717987240.9593968,
+    "high_risk_counties": 5,
+    "decl_last10y_median": 28.0,
+    "nfip_claims_last10y": 23389.0,
+    "nfip_paid_last10y": 1126347570.0,
+    "event_claims": 0.0,
+    "event_paid": 0.0,
+    "event_window": [
+      "2026-11-16",
+      "2026-12-16"
+    ],
+    "claims_data_asof": "2026-12-06",
+    "partial_ct_regions": 0,
+    "outside_coverage": []
+  },
+  "delinquency_uplift": {
+    "low": 0.18,
+    "high": 0.18,
+    "source": "ICE, Climate Risk and Housing whitepaper (benchmark from an external proprietary model; verify against the original before quoting); floods",
+    "own_estimate": false
+  }
+}

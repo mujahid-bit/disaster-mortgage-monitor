@@ -1,0 +1,53 @@
+{
+  "name": "Severe Storms, Straight-Line Winds, Tornadoes, And Flooding (DR-4965-KS)",
+  "dataset_version": "0.1.0",
+  "generated_utc": "2026-12-06T18:33:28Z",
+  "declarations": [
+    {
+      "declaration_id": "DR-4965-KS",
+      "title": "SEVERE STORMS, STRAIGHT-LINE WINDS, TORNADOES, AND FLOODING",
+      "state": "KS",
+      "incident_type": "Severe Storm",
+      "category": "severe_storm",
+      "begin": "2026-09-30T00:00:00.000",
+      "end": "2026-10-02T00:00:00.000",
+      "declared": "2026-12-01T00:00:00.000",
+      "ia": false,
+      "counties": 12
+    }
+  ],
+  "incident_category": "severe_storm",
+  "totals": {
+    "counties": 12,
+    "states": [
+      "KS"
+    ],
+    "owner_occupied": 31531.0,
+    "with_mortgage": 14509.0,
+    "with_mortgage_moe": 567.2063116715117,
+    "mortgage_share": 0.46015032824839047,
+    "res_structures": 48633.0,
+    "nfip_policies": 173.0,
+    "nfip_penetration": 0.0035572553615857544,
+    "sfha_structures": 1465.0,
+    "sfha_uninsured": 1206.0,
+    "sfha_uninsured_share": 0.8232081911262799,
+    "nonrenewal_2018": 0.010707738416161865,
+    "nonrenewal_2023": 0.01084472423963717,
+    "eal_building": 51697892.887659885,
+    "high_risk_counties": 0,
+    "decl_last10y_median": 8.5,
+    "nfip_claims_last10y": 17.0,
+    "nfip_paid_last10y": 192209.0,
+    "event_claims": 1.0,
+    "event_paid": 0.0,
+    "event_window": [
+      "2026-09-30",
+      "2026-11-01"
+    ],
+    "claims_data_asof": "2026-12-06",
+    "partial_ct_regions": 0,
+    "outside_coverage": []
+  },
+  "delinquency_uplift": null
+}

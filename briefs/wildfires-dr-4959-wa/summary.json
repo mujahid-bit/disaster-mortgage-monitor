@@ -1,0 +1,58 @@
+{
+  "name": "Wildfires (DR-4959-WA)",
+  "dataset_version": "0.1.0",
+  "generated_utc": "2026-12-06T18:33:26Z",
+  "declarations": [
+    {
+      "declaration_id": "DR-4959-WA",
+      "title": "WILDFIRES",
+      "state": "WA",
+      "incident_type": "Fire",
+      "category": "fire",
+      "begin": "2026-07-23T00:00:00.000",
+      "end": "2026-08-25T00:00:00.000",
+      "declared": "2026-12-01T00:00:00.000",
+      "ia": false,
+      "counties": 11
+    }
+  ],
+  "incident_category": "fire",
+  "totals": {
+    "counties": 11,
+    "states": [
+      "WA"
+    ],
+    "owner_occupied": 297730.0,
+    "with_mortgage": 177653.0,
+    "with_mortgage_moe": 2429.9111094852833,
+    "mortgage_share": 0.5966916333590837,
+    "res_structures": 453574.0,
+    "nfip_policies": 1942.0,
+    "nfip_penetration": 0.004281550529792272,
+    "sfha_structures": 6244.0,
+    "sfha_uninsured": 5178.0,
+    "sfha_uninsured_share": 0.8292761050608585,
+    "nonrenewal_2018": 0.005099913680179959,
+    "nonrenewal_2023": 0.009190502804554461,
+    "eal_building": 349754761.5642995,
+    "high_risk_counties": 0,
+    "decl_last10y_median": 24.0,
+    "nfip_claims_last10y": 163.0,
+    "nfip_paid_last10y": 4712735.0,
+    "event_claims": 0.0,
+    "event_paid": 0.0,
+    "event_window": [
+      "2026-07-23",
+      "2026-09-24"
+    ],
+    "claims_data_asof": "2026-12-06",
+    "partial_ct_regions": 0,
+    "outside_coverage": []
+  },
+  "delinquency_uplift": {
+    "low": 2.5,
+    "high": 2.5,
+    "source": "ICE, Climate Risk and Housing whitepaper (benchmark from an external proprietary model; verify against the original before quoting); wildfires",
+    "own_estimate": false
+  }
+}

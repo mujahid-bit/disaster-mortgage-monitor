@@ -1,0 +1,58 @@
+{
+  "name": "Severe Storms, Flooding, Landslides, And Mudslides (DR-4966-CO)",
+  "dataset_version": "0.1.0",
+  "generated_utc": "2026-12-06T18:33:28Z",
+  "declarations": [
+    {
+      "declaration_id": "DR-4966-CO",
+      "title": "SEVERE STORMS, FLOODING, LANDSLIDES, AND MUDSLIDES",
+      "state": "CO",
+      "incident_type": "Flood",
+      "category": "flood",
+      "begin": "2026-10-22T00:00:00.000",
+      "end": "2026-10-25T00:00:00.000",
+      "declared": "2026-12-01T00:00:00.000",
+      "ia": false,
+      "counties": 2
+    }
+  ],
+  "incident_category": "flood",
+  "totals": {
+    "counties": 2,
+    "states": [
+      "CO"
+    ],
+    "owner_occupied": 8185.0,
+    "with_mortgage": 4720.0,
+    "with_mortgage_moe": 430.85032203771186,
+    "mortgage_share": 0.5766646304215027,
+    "res_structures": 18088.0,
+    "nfip_policies": 170.0,
+    "nfip_penetration": 0.009398496240601503,
+    "sfha_structures": 925.0,
+    "sfha_uninsured": 785.0,
+    "sfha_uninsured_share": 0.8486486486486486,
+    "nonrenewal_2018": 0.00852184483811851,
+    "nonrenewal_2023": 0.011454612095296274,
+    "eal_building": 12878922.031584313,
+    "high_risk_counties": 0,
+    "decl_last10y_median": 3.5,
+    "nfip_claims_last10y": 10.0,
+    "nfip_paid_last10y": 132876.0,
+    "event_claims": 56.0,
+    "event_paid": 273153.72,
+    "event_window": [
+      "2026-10-22",
+      "2026-11-24"
+    ],
+    "claims_data_asof": "2026-12-06",
+    "partial_ct_regions": 0,
+    "outside_coverage": []
+  },
+  "delinquency_uplift": {
+    "low": 0.18,
+    "high": 0.18,
+    "source": "ICE, Climate Risk and Housing whitepaper (benchmark from an external proprietary model; verify against the original before quoting); floods",
+    "own_estimate": false
+  }
+}

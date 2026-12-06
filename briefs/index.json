@@ -1,0 +1,110 @@
+[
+  {
+    "declaration_id": "DR-4967-NJ",
+    "name": "Severe Storms (DR-4967-NJ)",
+    "state": "NJ",
+    "declared": "2026-12-02",
+    "path": "severe-storms-dr-4967-nj",
+    "with_mortgage": 188195.0,
+    "counties": 3
+  },
+  {
+    "declaration_id": "DR-4958-KS",
+    "name": "Severe Storms And Straight-Line Winds (DR-4958-KS)",
+    "state": "KS",
+    "declared": "2026-12-01",
+    "path": "severe-storms-and-straight-line-winds-dr-4958-ks",
+    "with_mortgage": 20747.0,
+    "counties": 1
+  },
+  {
+    "declaration_id": "DR-4959-WA",
+    "name": "Wildfires (DR-4959-WA)",
+    "state": "WA",
+    "declared": "2026-12-01",
+    "path": "wildfires-dr-4959-wa",
+    "with_mortgage": 177653.0,
+    "counties": 11
+  },
+  {
+    "declaration_id": "DR-4960-SD",
+    "name": "Severe Storm And Straight-Line Winds (DR-4960-SD)",
+    "state": "SD",
+    "declared": "2026-12-01",
+    "path": "severe-storm-and-straight-line-winds-dr-4960-sd",
+    "with_mortgage": 136523.0,
+    "counties": 66
+  },
+  {
+    "declaration_id": "DR-4961-WA",
+    "name": "Wildfires (DR-4961-WA)",
+    "state": "WA",
+    "declared": "2026-12-01",
+    "path": "wildfires-dr-4961-wa",
+    "with_mortgage": 1292344.0,
+    "counties": 39
+  },
+  {
+    "declaration_id": "DR-4962-WA",
+    "name": "Wildfires (DR-4962-WA)",
+    "state": "WA",
+    "declared": "2026-12-01",
+    "path": "wildfires-dr-4962-wa",
+    "with_mortgage": 1292344.0,
+    "counties": 39
+  },
+  {
+    "declaration_id": "DR-4963-AL",
+    "name": "Hurricane Isaias (DR-4963-AL)",
+    "state": "AL",
+    "declared": "2026-12-01",
+    "path": "hurricane-isaias-dr-4963-al",
+    "with_mortgage": 116342.0,
+    "counties": 23
+  },
+  {
+    "declaration_id": "DR-4964-NM",
+    "name": "Severe Storms And Flooding Associated With Hurricane Polo (DR-4964-NM)",
+    "state": "NM",
+    "declared": "2026-12-01",
+    "path": "severe-storms-and-flooding-associated-with-hurricane-polo-dr-4964-nm",
+    "with_mortgage": 302020.0,
+    "counties": 33
+  },
+  {
+    "declaration_id": "DR-4965-KS",
+    "name": "Severe Storms, Straight-Line Winds, Tornadoes, And Flooding (DR-4965-KS)",
+    "state": "KS",
+    "declared": "2026-12-01",
+    "path": "severe-storms-straight-line-winds-tornadoes-and-flooding-dr-4965-ks",
+    "with_mortgage": 14509.0,
+    "counties": 12
+  },
+  {
+    "declaration_id": "DR-4966-CO",
+    "name": "Severe Storms, Flooding, Landslides, And Mudslides (DR-4966-CO)",
+    "state": "CO",
+    "declared": "2026-12-01",
+    "path": "severe-storms-flooding-landslides-and-mudslides-dr-4966-co",
+    "with_mortgage": 4720.0,
+    "counties": 2
+  },
+  {
+    "declaration_id": "DR-4957-FL",
+    "name": "Severe Storms And Flooding (DR-4957-FL)",
+    "state": "FL",
+    "declared": "2026-11-26",
+    "path": "severe-storms-and-flooding-dr-4957-fl",
+    "with_mortgage": 836041.0,
+    "counties": 8
+  },
+  {
+    "declaration_id": "DR-4956-FL",
+    "name": "Severe Storms And Flooding (DR-4956-FL)",
+    "state": "FL",
+    "declared": "2026-11-24",
+    "path": "severe-storms-and-flooding-dr-4956-fl",
+    "with_mortgage": 453604.0,
+    "counties": 7
+  }
+]

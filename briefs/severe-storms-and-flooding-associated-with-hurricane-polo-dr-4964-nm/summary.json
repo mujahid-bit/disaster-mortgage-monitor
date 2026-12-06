@@ -1,0 +1,58 @@
+{
+  "name": "Severe Storms And Flooding Associated With Hurricane Polo (DR-4964-NM)",
+  "dataset_version": "0.1.0",
+  "generated_utc": "2026-12-06T18:33:27Z",
+  "declarations": [
+    {
+      "declaration_id": "DR-4964-NM",
+      "title": "SEVERE STORMS AND FLOODING ASSOCIATED WITH HURRICANE POLO",
+      "state": "NM",
+      "incident_type": "Flood",
+      "category": "flood",
+      "begin": "2026-09-20T00:00:00.000",
+      "end": "2026-10-02T00:00:00.000",
+      "declared": "2026-12-01T00:00:00.000",
+      "ia": false,
+      "counties": 33
+    }
+  ],
+  "incident_category": "flood",
+  "totals": {
+    "counties": 33,
+    "states": [
+      "NM"
+    ],
+    "owner_occupied": 585937.0,
+    "with_mortgage": 302020.0,
+    "with_mortgage_moe": 3776.550939680279,
+    "mortgage_share": 0.5154479065155468,
+    "res_structures": 858417.0,
+    "nfip_policies": 11232.0,
+    "nfip_penetration": 0.01308454981669748,
+    "sfha_structures": 49172.0,
+    "sfha_uninsured": 42347.0,
+    "sfha_uninsured_share": 0.8612014967867893,
+    "nonrenewal_2018": 0.009723583252124343,
+    "nonrenewal_2023": 0.01298043936464155,
+    "eal_building": 785706762.8666152,
+    "high_risk_counties": 2,
+    "decl_last10y_median": 20.0,
+    "nfip_claims_last10y": 670.0,
+    "nfip_paid_last10y": 27585246.0,
+    "event_claims": 72.0,
+    "event_paid": 392453.82999999996,
+    "event_window": [
+      "2026-09-20",
+      "2026-11-01"
+    ],
+    "claims_data_asof": "2026-12-06",
+    "partial_ct_regions": 0,
+    "outside_coverage": []
+  },
+  "delinquency_uplift": {
+    "low": 0.18,
+    "high": 0.18,
+    "source": "ICE, Climate Risk and Housing whitepaper (benchmark from an external proprietary model; verify against the original before quoting); floods",
+    "own_estimate": false
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "name": "Severe Storm And Straight-Line Winds (DR-4960-SD)",
+  "dataset_version": "0.1.0",
+  "generated_utc": "2026-12-06T18:33:26Z",
+  "declarations": [
+    {
+      "declaration_id": "DR-4960-SD",
+      "title": "SEVERE STORM AND STRAIGHT-LINE WINDS",
+      "state": "SD",
+      "incident_type": "Severe Storm",
+      "category": "severe_storm",
+      "begin": "2026-08-11T00:00:00.000",
+      "end": "2026-08-12T00:00:00.000",
+      "declared": "2026-12-01T00:00:00.000",
+      "ia": false,
+      "counties": 66
+    }
+  ],
+  "incident_category": "severe_storm",
+  "totals": {
+    "counties": 66,
+    "states": [
+      "SD"
+    ],
+    "owner_occupied": 250621.0,
+    "with_mortgage": 136523.0,
+    "with_mortgage_moe": 1989.903766517366,
+    "mortgage_share": 0.5447388686502728,
+    "res_structures": 396052.0,
+    "nfip_policies": 1960.0,
+    "nfip_penetration": 0.004948845101148334,
+    "sfha_structures": 9143.0,
+    "sfha_uninsured": 7834.0,
+    "sfha_uninsured_share": 0.8568303620255934,
+    "nonrenewal_2018": 0.008691021103578672,
+    "nonrenewal_2023": 0.011475214766519961,
+    "eal_building": 392393208.7588077,
+    "high_risk_counties": 0,
+    "decl_last10y_median": 18.0,
+    "nfip_claims_last10y": 621.0,
+    "nfip_paid_last10y": 22363800.0,
+    "event_claims": 1.0,
+    "event_paid": 0.0,
+    "event_window": [
+      "2026-08-11",
+      "2026-09-11"
+    ],
+    "claims_data_asof": "2026-12-06",
+    "partial_ct_regions": 0,
+    "outside_coverage": []
+  },
+  "delinquency_uplift": null
+}

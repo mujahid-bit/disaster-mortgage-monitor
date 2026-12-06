@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this dataset or software, please cite it as below."
+title: "Disaster Mortgage Impact Monitor: open county dataset and rapid disaster briefs"
+version: 0.2.0
+date-released: 2026-12-06
+license: [MIT, CC-BY-4.0]
+type: dataset
+authors:
+  - family-names: Merchant
+    given-names: Mujahid
+    # orcid: "https://orcid.org/0000-0000-0000-0000"  # add your ORCID
+# doi: 10.5281/zenodo.XXXXXXX  # add after the first Zenodo release
+keywords: [disaster, mortgage, flood insurance, FEMA, NFIP, climate risk, housing]

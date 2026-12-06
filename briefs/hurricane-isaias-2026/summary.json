@@ -1,0 +1,71 @@
+{
+  "name": "Hurricane Isaias (2026)",
+  "dataset_version": "0.1.0",
+  "generated_utc": "2026-12-06T18:56:50Z",
+  "declarations": [
+    {
+      "declaration_id": "DR-4955-FL",
+      "title": "HURRICANE ISAIAS",
+      "state": "FL",
+      "incident_type": "Hurricane",
+      "category": "hurricane",
+      "begin": "2026-10-06T00:00:00.000",
+      "end": "2026-10-12T00:00:00.000",
+      "declared": "2026-10-27T00:00:00.000",
+      "ia": false,
+      "counties": 15
+    },
+    {
+      "declaration_id": "DR-4963-AL",
+      "title": "HURRICANE ISAIAS",
+      "state": "AL",
+      "incident_type": "Hurricane",
+      "category": "hurricane",
+      "begin": "2026-10-07T00:00:00.000",
+      "end": "2026-10-12T00:00:00.000",
+      "declared": "2026-12-01T00:00:00.000",
+      "ia": false,
+      "counties": 23
+    }
+  ],
+  "incident_category": "hurricane",
+  "totals": {
+    "counties": 38,
+    "states": [
+      "AL",
+      "FL"
+    ],
+    "owner_occupied": 587624.0,
+    "with_mortgage": 312913.0,
+    "with_mortgage_moe": 3657.3349586823465,
+    "mortgage_share": 0.5325054796944986,
+    "res_structures": 947113.0,
+    "nfip_policies": 64256.0,
+    "nfip_penetration": 0.06784406929268208,
+    "sfha_structures": 75286.0,
+    "sfha_uninsured": 41396.0,
+    "sfha_uninsured_share": 0.5498499056929576,
+    "nonrenewal_2018": 0.007736074428546141,
+    "nonrenewal_2023": 0.017052257395885787,
+    "eal_building": 1106502091.6599112,
+    "high_risk_counties": 2,
+    "decl_last10y_median": 12.0,
+    "nfip_claims_last10y": 13653.0,
+    "nfip_paid_last10y": 552556326.0,
+    "event_claims": 454.0,
+    "event_paid": 5992175.33,
+    "event_window": [
+      "2026-10-06",
+      "2026-11-11"
+    ],
+    "claims_data_asof": "2026-12-06",
+    "partial_ct_regions": 0,
+    "outside_coverage": []
+  },
+  "delinquency_uplift": {
+    "low": 0.21,
+    "high": 0.21,
+    "source": "ICE, Climate Risk and Housing whitepaper (benchmark from an external proprietary model; verify against the original before quoting); tropical storms and hurricanes",
+    "own_estimate": false
+  }
+}
