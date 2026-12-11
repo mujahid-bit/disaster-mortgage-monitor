@@ -1,7 +1,7 @@
 {
   "name": "Hurricane Isaias (2026)",
-  "dataset_version": "0.1.0",
-  "generated_utc": "2026-12-06T18:56:50Z",
+  "dataset_version": "0.2.0",
+  "generated_utc": "2026-12-11T08:17:05Z",
   "declarations": [
     {
       "declaration_id": "DR-4955-FL",
@@ -47,7 +47,7 @@
     "sfha_uninsured_share": 0.5498499056929576,
     "nonrenewal_2018": 0.007736074428546141,
     "nonrenewal_2023": 0.017052257395885787,
-    "eal_building": 1106502091.6599112,
+    "eal_building": 1106502091.659911,
     "high_risk_counties": 2,
     "decl_last10y_median": 12.0,
     "nfip_claims_last10y": 13653.0,
@@ -65,7 +65,7 @@
   "delinquency_uplift": {
     "low": 0.21,
     "high": 0.21,
-    "source": "ICE, Climate Risk and Housing whitepaper (benchmark from an external proprietary model; verify against the original before quoting); tropical storms and hurricanes",
+    "source": "ICE (Intercontinental Exchange), climate risk and housing research, 2025: delinquency probability rises about 21% after hurricanes, 18% after floods and roughly 250% after wildfires, within 1-3 months (external benchmark from a proprietary model); tropical storms and hurricanes",
     "own_estimate": false
   }
 }
