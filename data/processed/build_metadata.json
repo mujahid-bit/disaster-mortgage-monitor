@@ -1,14 +1,14 @@
 {
   "dataset": "Disaster Mortgage Impact Monitor - open county dataset",
   "version": "0.2.0",
-  "built_utc": "2026-12-14T04:31:20Z",
+  "built_utc": "2026-12-15T10:56:14Z",
   "inputs": {
     "declarations": {
       "title": "OpenFEMA Disaster Declarations Summaries v2",
       "url": "https://www.fema.gov/api/open/v2/DisasterDeclarationsSummaries.parquet",
       "landing": "https://www.fema.gov/openfema-data-page/disaster-declarations-summaries-v2",
       "file": "DisasterDeclarationsSummaries_v2.parquet",
-      "retrieved_utc": "2026-12-14T04:31:06Z",
+      "retrieved_utc": "2026-12-15T10:55:56Z",
       "bytes": 3433695,
       "sha256": "99232573abd2e947d3fde1aaeea68f267cd07fb9639cf171bd8149b09b148950"
     },
