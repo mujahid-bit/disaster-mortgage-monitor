@@ -5,25 +5,25 @@
     "DR-4963-AL"
   ],
   "totals": {
-    "owner_registrations": 31586.0,
-    "owners_damaged": 8555.0,
-    "owners_destroyed": 67.0,
-    "verified_loss_usd": 92234002.13,
-    "fema_repair_paid_usd": 62976341.74,
-    "owners_uninsured_damaged": 5181.0,
-    "owners_flood_damage_no_flood_ins": 319.0,
-    "owners_uninsured_needing_repair": 5172.0,
-    "owners_stranded": 460.0,
-    "owners_stranded_low_income": 248.0,
-    "unfunded_gap_usd": 5308668.88,
-    "uninsured_share_of_damaged": 0.6056107539450614,
-    "est_mortgaged_stranded": 248.0869626168854,
-    "est_mortgaged_uninsured_damaged": 2823.7562941979068,
-    "all_registrations": 55918,
-    "renter_registrations": 24030,
-    "owners_inspected": 18194,
+    "owner_registrations": 31831.0,
+    "owners_damaged": 8793.0,
+    "owners_destroyed": 69.0,
+    "verified_loss_usd": 94833302.13,
+    "fema_repair_paid_usd": 65330655.02,
+    "owners_uninsured_damaged": 5255.0,
+    "owners_flood_damage_no_flood_ins": 330.0,
+    "owners_uninsured_needing_repair": 5246.0,
+    "owners_stranded": 431.0,
+    "owners_stranded_low_income": 229.0,
+    "unfunded_gap_usd": 5032176.88,
+    "uninsured_share_of_damaged": 0.5976344819742977,
+    "est_mortgaged_stranded": 232.32302756685021,
+    "est_mortgaged_uninsured_damaged": 2865.2639143801302,
+    "all_registrations": 56339,
+    "renter_registrations": 24202,
+    "owners_inspected": 18597,
     "loss_values_standardized": true,
-    "latest_application": "2026-12-16",
+    "latest_application": "2026-12-17",
     "declarations_covered": [
       "DR-4955-FL"
     ],
@@ -31,6 +31,6 @@
       "DR-4963-AL"
     ]
   },
-  "generated_utc": "2026-12-16T21:52:52Z",
+  "generated_utc": "2026-12-17T18:36:10Z",
   "source": "https://www.fema.gov/api/open/v2/IndividualsAndHouseholdsProgramValidRegistrations"
 }
