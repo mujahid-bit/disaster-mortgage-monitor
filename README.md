@@ -82,6 +82,7 @@ Machine-readable metadata: [CITATION.cff](CITATION.cff).
 ## License
 
 Code: MIT ([LICENSE](LICENSE)). Data and briefs: CC BY 4.0 ([LICENSE-DATA.md](LICENSE-DATA.md)).
+Fonts in `dmim/fonts/`: IBM Plex, SIL Open Font License 1.1 ([OFL.txt](dmim/fonts/OFL.txt)).
 
 ## Status
 

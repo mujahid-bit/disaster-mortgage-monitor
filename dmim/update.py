@@ -1,6 +1,6 @@
 """Daily update: refresh declarations, rebuild the dataset, and brief every new major (DR)
 declaration that does not have a brief yet. Refreshes the homeowner recovery gap of recent
-disasters. Keeps briefs/index.json as the list of briefs."""
+disasters, redraws the link-preview picture, and keeps briefs/index.json as the list of briefs."""
 import json
 import sys
 from datetime import datetime, timedelta, timezone
@@ -57,6 +57,15 @@ def refresh_recovery(d, skip=()):
         print(f"Refreshed: {name}", file=sys.stderr)
 
 
+def refresh_picture():
+    """Redraw the link-preview picture. A drawing problem never stops the daily update."""
+    from .share import make_picture
+    try:
+        make_picture()
+    except Exception as e:
+        print(f"Preview picture skipped, kept last version: {e}", file=sys.stderr)
+
+
 def update(days=30, refresh_all=False):
     for key in SOURCES:
         if refresh_all or key == "declarations":
@@ -90,4 +99,5 @@ def update(days=30, refresh_all=False):
     index.sort(key=lambda b: b["declared"], reverse=True)
     INDEX.write_text(json.dumps(index, indent=2))
     refresh_recovery(d, skip=created)
+    refresh_picture()
     return index

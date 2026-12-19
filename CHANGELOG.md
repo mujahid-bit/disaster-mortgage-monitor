@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- The daily update refreshes recovery-gap numbers for disasters declared in the last 180 days.
+- The daily update redraws `briefs/monitor-preview.png`, the link-preview picture for the live monitor page.
+
 ## 0.2.0 — 2026-12-06
 
 - Homeowner Recovery Gap: tract- and county-level counts of damaged owner-occupied homes with no
