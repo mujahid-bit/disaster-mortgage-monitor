@@ -4,9 +4,9 @@
     "url": "https://www.fema.gov/api/open/v2/DisasterDeclarationsSummaries.parquet",
     "landing": "https://www.fema.gov/openfema-data-page/disaster-declarations-summaries-v2",
     "file": "DisasterDeclarationsSummaries_v2.parquet",
-    "retrieved_utc": "2026-12-22T19:58:53Z",
-    "bytes": 3434241,
-    "sha256": "b47ae4674ed80548e9efb762eab5d79c1bb010de3abeef717e8f101cff218e8f"
+    "retrieved_utc": "2026-12-23T19:40:09Z",
+    "bytes": 3435133,
+    "sha256": "9f2c65b3b97cefd0538ff7e1fbf5fcaa880bf25dde19276936f50738069ca0f5"
   },
   "nfip_claims": {
     "title": "OpenFEMA FIMA NFIP Redacted Claims v3",

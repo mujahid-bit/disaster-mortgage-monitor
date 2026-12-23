@@ -1,7 +1,7 @@
 {
   "name": "Hurricane Isaias (2026)",
   "dataset_version": "0.2.0",
-  "generated_utc": "2026-12-22T20:01:03Z",
+  "generated_utc": "2026-12-23T19:42:11Z",
   "declarations": [
     {
       "declaration_id": "DR-4955-FL",
@@ -25,33 +25,33 @@
       "end": "2026-10-12T00:00:00.000",
       "declared": "2026-12-01T00:00:00.000",
       "ia": false,
-      "counties": 23
+      "counties": 24
     }
   ],
   "incident_category": "hurricane",
   "totals": {
-    "counties": 38,
+    "counties": 39,
     "states": [
       "AL",
       "FL"
     ],
-    "owner_occupied": 587624.0,
-    "with_mortgage": 312913.0,
-    "with_mortgage_moe": 3657.3349586823465,
-    "mortgage_share": 0.5325054796944986,
-    "res_structures": 947113.0,
-    "nfip_policies": 64256.0,
-    "nfip_penetration": 0.06784406929268208,
-    "sfha_structures": 75286.0,
-    "sfha_uninsured": 41396.0,
-    "sfha_uninsured_share": 0.5498499056929576,
-    "nonrenewal_2018": 0.007736074428546141,
-    "nonrenewal_2023": 0.017052257395885787,
-    "eal_building": 1106502091.659911,
-    "high_risk_counties": 2,
+    "owner_occupied": 694376.0,
+    "with_mortgage": 374317.0,
+    "with_mortgage_moe": 3940.2100197832096,
+    "mortgage_share": 0.5390696107008307,
+    "res_structures": 1106564.0,
+    "nfip_policies": 69582.0,
+    "nfip_penetration": 0.06288113475587494,
+    "sfha_structures": 85551.0,
+    "sfha_uninsured": 47434.0,
+    "sfha_uninsured_share": 0.5544528994401,
+    "nonrenewal_2018": 0.007469173761765957,
+    "nonrenewal_2023": 0.016152542858624136,
+    "eal_building": 1364588646.281941,
+    "high_risk_counties": 3,
     "decl_last10y_median": 12.0,
-    "nfip_claims_last10y": 13653.0,
-    "nfip_paid_last10y": 552556326.0,
+    "nfip_claims_last10y": 14388.0,
+    "nfip_paid_last10y": 564702288.0,
     "event_claims": 454.0,
     "event_paid": 5992175.33,
     "event_window": [

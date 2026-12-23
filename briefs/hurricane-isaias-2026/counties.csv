@@ -1,4 +1,5 @@
 fips,county_name,state_abbr,declarations,area_weight,acs_owner_occupied,acs_with_mortgage,acs_with_mortgage_moe,nfip_res_structures,nfip_res_policies,nfip_penetration_rate,nfip_sfha_structures,nfip_sfha_policies,nfip_penetration_rate_sfha,sfha_uninsured,nonrenewal_rate_2018,nonrenewal_rate_2023,nri_risk_rating,nri_eal_building_usd,decl_last10y,nfip_claims_last10y,nfip_paid_last10y_usd,event_claims,event_paid
+01097,Mobile,AL,DR-4963-AL,1.0,106752.0,61404.0,1466.0,159451.0,5326.0,0.0334,10265.0,4227.0,0.4118,6038.0,0.006,0.0112,Relatively High,258086554.62203,14,735,12145962,0.0,0.0
 12033,Escambia,FL,DR-4955-FL,1.0,83586.0,48779.0,1403.0,124506.0,9927.0,0.0797,7503.0,4845.0,0.6457,2658.0,0.0076,0.0212,Relatively High,148622231.47096196,28,2740,105248586,64.0,230874.92
 01003,Baldwin,AL,DR-4963-AL,1.0,76497.0,45248.0,1634.0,106671.0,8835.0,0.0828,11076.0,6564.0,0.5926,4512.0,0.0029,0.0093,Relatively High,208447114.98048225,11,3380,125526401,1.0,0.0
 12113,Santa Rosa,FL,DR-4955-FL,1.0,58531.0,37030.0,1225.0,82259.0,9594.0,0.1166,5343.0,3666.0,0.6861,1677.0,0.0093,0.0191,Relatively Moderate,79348741.48184061,30,1450,35260350,57.0,228453.91999999998
