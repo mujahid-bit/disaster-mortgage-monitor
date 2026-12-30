@@ -4,7 +4,7 @@
     "url": "https://www.fema.gov/api/open/v2/DisasterDeclarationsSummaries.parquet",
     "landing": "https://www.fema.gov/openfema-data-page/disaster-declarations-summaries-v2",
     "file": "DisasterDeclarationsSummaries_v2.parquet",
-    "retrieved_utc": "2026-12-29T20:54:46Z",
+    "retrieved_utc": "2026-12-30T23:34:49Z",
     "bytes": 3434941,
     "sha256": "b1fc75ea87b8c1d03e7c3a7a2434e9a8c149451ede622e210291e160e87fd9ca"
   },
